@@ -1,0 +1,357 @@
+:root {
+    --altura-campo: 3.4rem;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+}
+
+body {
+    min-height: 100vh;
+    padding-bottom: 4rem;
+    background: #F4F5FB;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.logo {
+    align-self: center;
+    margin-top: 30px;
+
+}
+
+
+.logo img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    margin: 50px auto;
+    padding: 0 2rem;
+    max-width: 800px;
+    width: 100%;
+
+}
+
+.titulo {
+    margin-bottom: 60px
+}
+
+.fa-solid fa-arrow-left {
+    font-size: 12px;
+}
+
+
+.voltar {
+    gap: 0.5rem;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    color: #A02058;
+    font-weight: 500;
+}
+
+
+.titulo h2 {
+    margin-top: 14px;
+    font-size: 30px;
+}
+
+.input {
+    width: 100%;
+    display: flex;
+    gap: 0.8rem
+}
+
+.input-2 {
+    flex: 1;
+    height: 3.5rem;
+    border-radius: 13px;
+    border: 2px solid #84848459;
+    padding-left: 14px;
+    outline: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.select-categoria {
+    padding: 0 10px;
+    height: 3.4rem;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background-color: white;
+    cursor: pointer;
+    flex-basis: 120px;
+    outline: none;
+    appearance: none;
+}
+
+
+.but {
+    background-color: #A52C6B;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    width: 11rem;
+    height: 3.5rem;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.container-lista {
+    margin: 35px auto;
+    padding: 0 2rem;
+    max-width: 800px;
+    width: 100%;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+
+}
+
+.lista-item {
+    background: #ffffff;
+    min-height: 3.5rem;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+}
+
+.left input[type="checkbox"] {
+    display: none;
+}
+
+.checkmark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #A02058;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+
+.left input:checked~.checkmark {
+    background-color: #A02058;
+
+}
+
+.delete {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+
+}
+
+.delete img {
+    width: 27px;
+    height: auto;
+    display: block;
+
+}
+
+.mensagem-alerta {
+    background-color: #bb2534;
+    margin: 33px auto;
+    max-width: 450px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0.7rem;
+    border-radius: 15px;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.3s ease, background-color 0.3s;
+
+}
+
+.alerta {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.alerta img {
+    display: block;
+}
+
+.alerta span {
+    color: #fff;
+    font-weight: 500;
+}
+
+
+.alert-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+}
+
+
+.alert-button img {
+    pointer-events: none;
+}
+
+.footer-actions {
+    margin-top: 30px;
+    text-align: center;
+
+}
+
+.btn-limpar {
+    background-color: transparent;
+    border: 1px solid rgb(141 131 131);
+    color: rgb(165, 44, 107);
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.btn-limpar:hover {
+    background-color: rgb(159, 53, 108);
+    color: white;
+}
+
+
+.etiqueta-categoria {
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: capitalize;
+    margin-right: 8px;
+    color: white;
+    background-color: #95a5a6;
+
+}
+
+
+.lista-item.tag-padaria .etiqueta-categoria {
+    background-color: #e67e22;
+}
+
+/* Laranja */
+.lista-item.tag-hortifruti .etiqueta-categoria {
+    background-color: #2ecc71;
+}
+
+/* Verde */
+.lista-item.tag-carnes .etiqueta-categoria {
+    background-color: #c0392b;
+}
+
+/* Vermelho */
+.lista-item.tag-limpeza .etiqueta-categoria {
+    background-color: #3498db;
+}
+
+
+
+
+/* Responsividade para Celulares */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0 1.2rem;
+
+        margin: 30px auto;
+    }
+
+    .titulo h2 {
+        font-size: 24px;
+
+    }
+
+
+    .input {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .input-2,
+    .select-categoria,
+    .but {
+        width: 100%;
+
+        flex-basis: auto;
+        height: 4rem;
+
+    }
+
+    .but {
+        order: 3;
+
+    }
+
+
+    .lista-item {
+        display: flex;
+        flex-direction: row !important;
+        /* Força a continuar em linha, nunca em coluna */
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+
+    .left {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        flex: 1;
+
+        overflow: hidden;
+    }
+
+    .delete {
+        margin-left: 10px;
+        flex-shrink: 0;
+
+    }
+
+
+}
+
+
+@media (max-width: 900px) {
+
+    .container {
+        max-width: 90%;
+    }
+
+    .container-lista {
+        max-width: 90%;
+    }
+}

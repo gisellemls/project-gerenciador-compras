@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Compras</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Iniciando com nossa LOGO -->
+    <header class="logo">
+        <img src="./assets/logo.png" alt="logo-gerenciador-de-compras">
+
+    </header>
+
+
+    <!-- Container que agrupa nosso link e texto, juntos com input e button -->
+    <main class="container">
+
+        <div class="titulo">
+            <a href="javascript:history.back()" class="voltar">
+                <i class="fa-solid fa-arrow-left"></i> Voltar
+            </a>
+            <h2>Compras da semana</h2>
+        </div>
+
+        <div class="input">
+
+            <input class="input-2" type="text" placeholder="O que vamos comprar?">
+
+            <select class="select-categoria">
+                <option value="outros">Outros</option>
+                <option value="padaria">Padaria</option>
+                <option value="hortifruti">Hortifruti</option>
+                <option value="limpeza">Limpeza</option>
+                <option value="carnes">Carnes</option>
+
+            </select>
+
+            <button class="but">Adicionar</button>
+
+        </div>
+
+    </main>
+
+
+    <!-- Aqui está nossa lista de compras -->
+
+    <ul class="container-lista">
+
+
+
+    </ul>
+
+
+    <div class="footer-actions">
+        <button class="btn-limpar">Limpar Toda a Lista</button>
+    </div>
+
+
+
+
+
+    <div class="mensagem-alerta">
+
+        <div class="alerta">
+            <img src="./assets/warning-circle-filled.png" alt="icone-deletar">
+            <span class="item-remov">O item foi removido da lista</span>
+        </div>
+
+        <button class="alert-button">
+            <img src="./assets/delete-small.png" alt="fechar-mensagem" class="fechar-mensangem">
+        </button>
+
+    </div>
+
+
+
+
+
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
